@@ -6,7 +6,7 @@ namespace CafeSoft
     public class Cafetera
     {
         // Precio firmado en el documento de requisitos con el cliente
-        public const double PRECIO_CAFE = 1.10;
+        public const double PRECIO_CAFE = 1.20;
         private const int TEMPERATURA_AGUA = 92;
         private const int MAX_CAFES = 14;
 
