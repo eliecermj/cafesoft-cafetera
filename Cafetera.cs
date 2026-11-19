@@ -24,5 +24,12 @@ namespace CafeSoft
             saldo -= PRECIO_CAFE;
             return "Café servido a " + TEMPERATURA_AGUA + " ºC";
         }
+
+        public string PagarConTarjeta(string numeroTarjeta)
+        {
+            // Simulación: el TPV siempre acepta el pago
+            saldo += PRECIO_CAFE;
+            return Servir();
+        }
     }
 }
